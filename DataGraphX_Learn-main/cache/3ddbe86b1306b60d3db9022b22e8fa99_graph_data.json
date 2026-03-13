@@ -1,0 +1,44 @@
+{
+  "nodes": [
+    {
+      "id": "Drv8833",
+      "type": "未来展望",
+      "properties": {}
+    },
+    {
+      "id": "电源电压",
+      "type": "未来展望",
+      "properties": {}
+    },
+    {
+      "id": "Pwm",
+      "type": "未来展望",
+      "properties": {}
+    },
+    {
+      "id": "直流电机",
+      "type": "未来展望",
+      "properties": {}
+    }
+  ],
+  "relationships": [
+    {
+      "source": "id='Drv8833' type='未来展望' properties={}",
+      "target": "id='电源电压' type='未来展望' properties={}",
+      "type": "支持",
+      "properties": {}
+    },
+    {
+      "source": "id='电源电压' type='未来展望' properties={}",
+      "target": "id='2.7 V 至 10.0 V' type='未来展望' properties={}",
+      "type": "支持",
+      "properties": {}
+    },
+    {
+      "source": "id='Pwm' type='未来展望' properties={}",
+      "target": "id='直流电机' type='未来展望' properties={}",
+      "type": "产生",
+      "properties": {}
+    }
+  ]
+}
