@@ -1,0 +1,44 @@
+{
+  "nodes": [
+    {
+      "id": "集体安全条约组织（Csto）",
+      "type": "研究方法",
+      "properties": {}
+    },
+    {
+      "id": "俄罗斯",
+      "type": "研究方法",
+      "properties": {}
+    },
+    {
+      "id": "中亚--高加索走廊",
+      "type": "研究方法",
+      "properties": {}
+    },
+    {
+      "id": "北极地区",
+      "type": "研究方法",
+      "properties": {}
+    }
+  ],
+  "relationships": [
+    {
+      "source": "id='俄罗斯' type='研究方法' properties={}",
+      "target": "id='集体安全条约组织（Csto）' type='研究方法' properties={}",
+      "type": "依赖于",
+      "properties": {}
+    },
+    {
+      "source": "id='集体安全条约组织（Csto）' type='研究方法' properties={}",
+      "target": "id='中亚--高加索走廊' type='研究方法' properties={}",
+      "type": "支持",
+      "properties": {}
+    },
+    {
+      "source": "id='俄罗斯' type='研究方法' properties={}",
+      "target": "id='北极地区' type='研究方法' properties={}",
+      "type": "依赖于",
+      "properties": {}
+    }
+  ]
+}
